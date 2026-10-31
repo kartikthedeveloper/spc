@@ -158,28 +158,6 @@ export default function Hero() {
           {/* LEFT CONTENT */}
           <div className="relative z-10">
 
-            {/* BRAND BADGE */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-blue-200/80 bg-white/80 px-3 py-2 text-[10px] font-bold tracking-[1.5px] text-blue-700 shadow-sm backdrop-blur-xl sm:text-xs"
-            >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 text-white">
-                <Sparkles size={14} />
-              </span>
-
-              SUCCESS POINT SIKAR
-
-              <span className="h-1 w-1 rounded-full bg-blue-400" />
-
-              CAREER & TECHNOLOGY EDUCATION
-
-              <span className="rounded-full bg-emerald-50 px-2 py-1 text-[9px] tracking-wide text-emerald-700">
-                IN SIKAR
-              </span>
-            </motion.div>
-
             {/* MAIN HEADING */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
